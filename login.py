@@ -1,7 +1,7 @@
 import streamlit as st
 import hashlib
 from menu import tampilkan_menu
-from datbase import koneksi
+from database import koneksi
 
 st.set_page_config(page_title="Aplikasi Penyewaan", page_icon="🏷️", layout="centered")
 
