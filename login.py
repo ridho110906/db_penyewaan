@@ -1,19 +1,9 @@
 import streamlit as st
-import mysql.connector
 import hashlib
 from menu import tampilkan_menu
+from datbase import koneksi
 
 st.set_page_config(page_title="Aplikasi Penyewaan", page_icon="🏷️", layout="centered")
-
-# Fungsi untuk menyambung ke database MySQL (Laragon)
-def koneksi():
-    return mysql.connector.connect(
-        host="localhost",
-        user="root",
-        password="",
-        database="db_penyewaan"
-    )
-
 
 # Fungsi untuk mengacak password (hash) agar tidak tersimpan sebagai teks biasa
 def hash_password(password):
